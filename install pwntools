@@ -1,4 +1,8 @@
 sudo apt-get install libcapstone-dev
 pip install pwntools
 
+
+winget install Python.Python.3.12
+
+
 pip install pwntools --break-system-packages
